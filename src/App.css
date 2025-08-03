@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #0d1418;
+    background-image: url(https://i.pinimg.com/736x/f1/fe/3a/f1fe3ae40a543011a262cd8f9d7e2ddb.jpg);
+    color: #e9edef;
+    height: 100vh;
+    width: 100vw;
+    }
+
+    #root {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    }
+
+
+    a {
+    text-decoration: none;
+    color: inherit;
+    }
+
+    button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0;
+    }

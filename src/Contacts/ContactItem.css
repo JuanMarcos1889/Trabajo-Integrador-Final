@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: inherit;          
+    text-decoration: none;
+}
+
+.contact-card {
+    width: 350px;
+    background-color: #292929;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease;
+    box-shadow: none;
+    border-left: 4px solid transparent;
+}
+
+.contact-card:hover {
+    background-color: #333;
+    transform: scale(1.02);
+    box-shadow: 0 2px 6px rgba(255, 0, 0, 0.2);
+    border-left: 4px solid #ff0000; 
+}
+
+.contact-info-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.wa-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #373837;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.contact-name {
+    color: #e0e0e0;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+    text-align: center;
+    word-break: break-word;
+}
+
+.contact-status {
+    color: #b0bec5;
+    font-size: 6px;
+    margin-top: 6px;
+    padding: 2px 8px;
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    max-width: 80px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+@media (min-width: 320px) {
+    .contact-card {
+        width: 280px;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+
+    .wa-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 40px;
+    }
+
+    .contact-info-container {
+        gap: 8px;
+    }
+
+    .contact-status {
+        font-size: 10px;
+        padding: 3px 8px;
+        max-width: 80px;
+    }
+
+    .contact-name {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 480px) {
+    .contact-card {
+        width: 350px;
+        padding: 12px;
+    }
+
+    .wa-avatar {
+        width: 45px;
+        height: 45px;
+        border-radius: 45px;
+    }
+
+    .contact-status {
+        font-size: 11px;
+        padding: 4px 9px;
+        max-width: 90px;
+    }
+
+    .contact-name {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 768px) {
+    .contact-card {
+        width: 400px;
+        padding: 14px;
+        margin-bottom: 14px;
+    }
+
+    .wa-avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 50px;
+    }
+
+    .contact-info-container {
+        gap: 12px;
+    }
+
+    .contact-status {
+        font-size: 12px;
+        padding: 5px 10px;
+        max-width: 100px;
+    }
+
+    .contact-name {
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .contact-card {
+        width: 450px !important;
+        padding: 15px;
+    }
+
+    .wa-avatar {
+        width: 55px;
+        height: 55px;
+        border-radius: 55px;
+    }
+
+    .contact-status {
+        font-size: 13px;
+        max-width: 110px;
+    }
+
+    .contact-name {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .contact-card {
+        width: 500px !important;
+        margin-bottom: 16px;
+    }
+
+    .wa-avatar {
+        width: 60px;
+        height: 60px;
+        border-radius: 60px;
+    }
+
+    .contact-info-container {
+        gap: 15px;
+    }
+
+    .contact-status {
+        padding: 6px 12px;
+        max-width: 120px;
+    }
+}
+
+@media (min-width: 2000px) {
+    .contact-card {
+        width: 600px !important;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-left-width: 6px;
+        border-radius: 16px;
+    }
+
+    .wa-avatar {
+        width: 70px;
+        height: 70px;
+        border-radius: 70px;
+        border-width: 3px;
+    }
+
+    .contact-info-container {
+        gap: 20px;
+    }
+
+    .contact-status {
+        font-size: 15px;
+        padding: 8px 15px;
+        max-width: 150px;
+        border-radius: 20px;
+    }
+
+    .contact-name {
+        font-size: 18px;
+    }
+
+    .contact-card:hover {
+        transform: translateY(-3px);
+        border-left-width: 6px;
+    }
+}
